@@ -1,0 +1,37 @@
+# Build output
+build/
+
+# Object files
+*.o
+*.obj
+*.a
+*.so
+*.out
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.swp
+*.tmp
+*.bak
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Private keys (never commit)
+keys/private.pem
+
+# Generated CMake files (later)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Misc
+.DS_Store
